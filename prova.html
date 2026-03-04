@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotos</title>
+    <style>
+        
+        *{
+            
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .caixa {
+            width: 1240px;
+            margin: 0 auto;
+            
+        }
+        .camera{
+            height: 27.5px;
+            width: 30px;
+            
+        }
+        .container{
+            display: flex;
+            align-items: center;
+            justify-content:space-between;
+            
+            
+            
+        }
+         .b{
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            
+
+            
+        }
+        .pesquisa{
+            height: 45px;
+            background: grey;
+            opacity: 56%;
+            border-radius: 5;
+            padding: 0 10px;
+            width: 1000px;
+            align-items: center;
+            display: flex;
+
+        }
+        .b2{
+            color: white;
+        }
+        .camera2{
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+        }
+        .img{
+            width: 390px;
+            height: 194px;
+        }
+        .container2{
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            row-gap: 15px;
+            justify-content: space-between;
+            
+        }
+        .t{
+            display: flex;
+            justify-content: center;
+        }
+        .t p {
+            
+            width: fit-content;
+            padding:  10px;
+        }
+        .background{
+            background-color: #d8d8d8;
+            
+        }
+
+        .card {
+            background: white;
+            width: 400px
+        }
+
+        .card img {
+            width: 100%;
+        }
+        .card .tag {
+            background-color: rgb(253, 253, 253);
+            color: black;
+            padding: 5px;
+            border-radius: 10px;
+            width: fit-content;
+        }
+        .titulo{
+            display: flex;
+            padding: 0 170px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container caixa">
+        <img class="camera" src="camera.jpg" alt="logo">
+        <ul class="b">
+            <li >home</li>
+            <li >galeria</li>
+        </ul>
+        <div class="pesquisa">
+            <p class="b2">Pesquise por imagens ou coleções</p>
+            <button id="button"></button>
+        </div>
+        <img class="camera2" src="camera.jpg" alt="logo">
+    </div>
+    <div class="background">
+        <h1 class="titulo">Galeria</h1>
+        <div class="container2 caixa">
+            
+            <div class="card">
+                <img class="img" src="mclaren.jpg" alt="imagem">
+                <p>Mc Laren</p>
+                <p class="tag">carro</p>
+            </div>
+            <div class="card">
+                <img class="img" src="mclaren1.jpg" alt="imagem">
+                <p>Mc Laren</p>
+                <p class="tag">carro</p>
+            </div>
+            <div class="card">
+                <img class="img" src="mclaren2.jpg" alt="imagem">
+                <p>Mc Laren</p>
+                <p class="tag">carro</p>
+            </div>
+            
+            <div class="card">
+                <img class="img" src="bugatti1.jpg" alt="imagem">
+                <p>Bugatti</p>
+                <p class="tag">carro</p>
+            </div>
+
+            <div class="card">
+                <img class="img" src="bugatti2.jpg" alt="imagem">
+                <p>Bugatti</p>
+                <p class="tag">carro</p>
+            </div>
+
+            <div class="card">
+                <img class="img" src="Bugatti.jpg" alt="imagem">
+                <p>Bugatti</p>
+                <p class="tag">carro</p>
+            </div>
+            
+            <div class="card">
+                <img class="img" src="bmw1.jpg" alt="imagem">
+                <p>Bmw</p>
+                <p class="tag">carro</p>
+            </div>
+
+            <div class="card">
+                <img class="img" src="bmw2.jpg" alt="imagem">
+                <p>Bmw</p>
+                <p class="tag">carro</p>
+            </div>
+
+            <div class="card">
+                <img class="img" src="bmw3.jpg" alt="imagem">
+                <p>Bmw</p>
+                <p class="tag">carro</p>
+            </div>
+            
+        </div>
+          <br>
+
+
+          <br>
+    </div>
+    <div class="t">
+        <p>© 2025 - Web Gallery </p>
+    </div>
+    <div id="relatorio-testes"></div>
+    <script src="prova.js"></script>
+</body>
+</html>
